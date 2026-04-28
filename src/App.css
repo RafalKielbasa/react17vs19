@@ -1,0 +1,199 @@
+.layout {
+  width: min(1180px, 100% - 2rem);
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+.hero {
+  background:
+    radial-gradient(circle at 20% -10%, #ffd166 0%, transparent 45%),
+    radial-gradient(circle at 85% 10%, #4cc9f0 0%, transparent 42%),
+    linear-gradient(135deg, #0c1821 0%, #1b2a41 100%);
+  color: #fdf6ec;
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(12, 24, 33, 0.25);
+  margin-bottom: 1.25rem;
+  animation: riseIn 0.5s ease;
+}
+
+.hero h1 {
+  margin: 0.4rem 0 0.7rem;
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  line-height: 1.1;
+  color: inherit;
+}
+
+.eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  font-weight: 700;
+  margin: 0;
+  opacity: 0.92;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  border: 1px solid #d4d7dd;
+  background: #fffaf1;
+  border-radius: 14px;
+  padding: 1rem;
+  text-align: left;
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.06);
+  animation: riseIn 0.45s ease;
+}
+
+.card h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin: 0 0 0.75rem;
+}
+
+.demoTitle {
+  margin: 0.4rem 0 0;
+}
+
+.formStack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.inlineForm {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.toggle {
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+  margin-bottom: 0.55rem;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+input {
+  border: 1px solid #bdc3d0;
+  border-radius: 10px;
+  padding: 0.58rem 0.68rem;
+  background: #ffffff;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 0.58rem 0.78rem;
+  background: #ff6b35;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 600;
+  transition:
+    transform 120ms ease,
+    filter 120ms ease;
+}
+
+button:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  background: #c8ced8;
+}
+
+.chatBox {
+  border: 1px dashed #b8bec9;
+  border-radius: 12px;
+  background: #fff;
+  padding: 0.6rem;
+  min-height: 120px;
+  margin-bottom: 0.6rem;
+}
+
+.message {
+  margin: 0 0 0.45rem;
+}
+
+.sending {
+  opacity: 0.5;
+}
+
+.error {
+  color: #b42318;
+  margin: 0.5rem 0 0;
+}
+
+.success {
+  color: #05603a;
+  margin: 0.5rem 0 0;
+}
+
+.muted {
+  color: #4a5565;
+}
+
+.canvas {
+  margin-top: 0.6rem;
+  border: 1px solid #bdc3d0;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.featureList {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.featureList li {
+  margin-bottom: 0.35rem;
+}
+
+@keyframes riseIn {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 900px) {
+  .layout {
+    width: min(1180px, 100% - 1rem);
+    padding: 1rem 0 2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 1.2rem;
+  }
+
+  .inlineForm {
+    align-items: stretch;
+  }
+}
